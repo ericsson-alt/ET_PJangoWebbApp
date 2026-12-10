@@ -34,7 +34,7 @@ MIDDLEWARE = [
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 
-ROOT_URLCONF = "SKP_DjangoWebApp.urls"
+ROOT_URLCONF = "ETP_DjangoWebApp.urls"
 
 TEMPLATES = [
     {
@@ -51,7 +51,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = "SKP_DjangoWebApp.wsgi.application"
+WSGI_APPLICATION = "ETP_DjangoWebApp.wsgi.application"
 
 DATABASES = {
     "default": {

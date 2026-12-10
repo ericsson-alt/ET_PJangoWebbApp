@@ -3,7 +3,7 @@ import os
 import sys
 
 def main():
-    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "SKP_DjangoWebApp.settings")
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "ETP_DjangoWebApp.settings")
     try:
         from django.core.management import execute_from_command_line
     except ImportError as exc:
